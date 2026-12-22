@@ -1,0 +1,40 @@
+{"id": "q01", "split": "dev", "type": "single", "question": "How do I configure CORS in a FastAPI application?", "gold_docs": ["cors.md"]}
+{"id": "q02", "split": "dev", "type": "single", "question": "What function does FastAPI provide to convert a Pydantic model into a JSON-compatible dictionary?", "gold_docs": ["encoder.md"]}
+{"id": "q03", "split": "dev", "type": "single", "question": "Which class is used to run code after returning an HTTP response?", "gold_docs": ["background-tasks.md"]}
+{"id": "q04", "split": "dev", "type": "single", "question": "How do I declare an HTTP cookie parameter in a path operation?", "gold_docs": ["cookie-params.md"]}
+{"id": "q05", "split": "dev", "type": "single", "question": "How do I return a custom HTTP status code from a path operation decorator?", "gold_docs": ["response-status-code.md"]}
+{"id": "q06", "split": "dev", "type": "single", "question": "Which exception should I raise to return an HTTP error response with a status code and detail message?", "gold_docs": ["handling-errors.md"]}
+{"id": "q07", "split": "dev", "type": "single", "question": "How do I serve static files from a directory in FastAPI?", "gold_docs": ["static-files.md"]}
+{"id": "q08", "split": "dev", "type": "single", "question": "Which class is used to write tests against a FastAPI application?", "gold_docs": ["testing.md"]}
+{"id": "q09", "split": "dev", "type": "multi", "question": "How do I validate numeric path parameters and string query parameters in FastAPI?", "gold_docs": ["path-params-numeric-validations.md", "query-params-str-validations.md"]}
+{"id": "q10", "split": "dev", "type": "multi", "question": "How do I handle both form fields and uploaded files in the same endpoint?", "gold_docs": ["request-forms.md", "request-files.md"]}
+{"id": "q11", "split": "dev", "type": "multi", "question": "How do I filter response data with response_model and avoid duplicating fields across input and output models?", "gold_docs": ["response-model.md", "extra-models.md"]}
+{"id": "q12", "split": "dev", "type": "multi", "question": "How do I perform a partial update with PATCH while encoding the updated model for storage?", "gold_docs": ["body-updates.md", "encoder.md"]}
+{"id": "q13", "split": "dev", "type": "vague", "question": "How do I add documentation details to my API?", "gold_docs": ["metadata.md", "path-operation-configuration.md"]}
+{"id": "q14", "split": "dev", "type": "vague", "question": "How do I organize complex input payloads?", "gold_docs": ["body-nested-models.md", "body-multiple-params.md"]}
+{"id": "q15", "split": "dev", "type": "vague", "question": "What should I do when a request fails?", "gold_docs": ["handling-errors.md"]}
+{"id": "q16", "split": "dev", "type": "unanswerable", "question": "How do I implement WebSocket endpoints with connection broadcasting in FastAPI?", "gold_docs": []}
+{"id": "q17", "split": "dev", "type": "unanswerable", "question": "How do I configure SQLAlchemy database sessions with dependency injection?", "gold_docs": []}
+{"id": "q18", "split": "dev", "type": "unanswerable", "question": "How do I set up OAuth2 with JWT bearer tokens in FastAPI?", "gold_docs": []}
+{"id": "q19", "split": "dev", "type": "false_premise", "question": "Since FastAPI automatically converts underscores to hyphens in HTTP headers never by default, how do I enable convert_underscores?", "gold_docs": ["header-params.md"]}
+{"id": "q20", "split": "dev", "type": "false_premise", "question": "Because TestClient requires running uvicorn in a separate terminal first, how do I configure the server URL in TestClient?", "gold_docs": ["testing.md"]}
+{"id": "q21", "split": "test", "type": "single", "question": "How do I read an HTTP header parameter in a FastAPI path operation?", "gold_docs": ["header-params.md"]}
+{"id": "q22", "split": "test", "type": "single", "question": "How do I declare a request body parameter using a Pydantic model?", "gold_docs": ["body.md"]}
+{"id": "q23", "split": "test", "type": "single", "question": "How do I add validation and metadata to a field inside a Pydantic request model?", "gold_docs": ["body-fields.md"]}
+{"id": "q24", "split": "test", "type": "single", "question": "How do I handle path parameters that contain file paths with slashes?", "gold_docs": ["path-params.md"]}
+{"id": "q25", "split": "test", "type": "single", "question": "How do I declare optional query parameters with default values?", "gold_docs": ["query-params.md"]}
+{"id": "q26", "split": "test", "type": "single", "question": "How do I mark a path operation as deprecated in the OpenAPI docs?", "gold_docs": ["path-operation-configuration.md"]}
+{"id": "q27", "split": "test", "type": "single", "question": "How do I upload a file using UploadFile in FastAPI?", "gold_docs": ["request-files.md"]}
+{"id": "q28", "split": "test", "type": "single", "question": "How do I group API routes using tags metadata in OpenAPI?", "gold_docs": ["metadata.md"]}
+{"id": "q29", "split": "test", "type": "multi", "question": "How do I accept multiple body parameters and define nested Pydantic models inside them?", "gold_docs": ["body-multiple-params.md", "body-nested-models.md"]}
+{"id": "q30", "split": "test", "type": "multi", "question": "How do I read both cookies and headers in the same path operation?", "gold_docs": ["cookie-params.md", "header-params.md"]}
+{"id": "q31", "split": "test", "type": "multi", "question": "How do I create a minimal FastAPI app and write an automated test for it?", "gold_docs": ["first-steps.md", "testing.md"]}
+{"id": "q32", "split": "test", "type": "multi", "question": "How do I return a custom HTTP status code and raise an HTTPException for missing items?", "gold_docs": ["response-status-code.md", "handling-errors.md"]}
+{"id": "q33", "split": "test", "type": "vague", "question": "How do I send data from a client to my FastAPI endpoint?", "gold_docs": ["body.md", "query-params.md", "request-forms.md"]}
+{"id": "q34", "split": "test", "type": "vague", "question": "How do I run extra work without slowing down the response?", "gold_docs": ["background-tasks.md"]}
+{"id": "q35", "split": "test", "type": "vague", "question": "How do I control what my endpoint sends back?", "gold_docs": ["response-model.md", "response-status-code.md"]}
+{"id": "q36", "split": "test", "type": "unanswerable", "question": "How do I build a GraphQL API with Strawberry in FastAPI?", "gold_docs": []}
+{"id": "q37", "split": "test", "type": "unanswerable", "question": "How do I deploy a FastAPI application using Docker and Gunicorn workers?", "gold_docs": []}
+{"id": "q38", "split": "test", "type": "unanswerable", "question": "How do I configure Redis response caching middleware in FastAPI?", "gold_docs": []}
+{"id": "q39", "split": "test", "type": "false_premise", "question": "Since FastAPI requires using the PUT method for partial updates instead of PATCH, how do I exclude unset fields with PUT?", "gold_docs": ["body-updates.md"]}
+{"id": "q40", "split": "test", "type": "false_premise", "question": "Because FastAPI automatically serves all files in a static/ folder without mounting StaticFiles, how do I turn that feature off?", "gold_docs": ["static-files.md"]}
