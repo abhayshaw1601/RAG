@@ -192,6 +192,9 @@ def run_evaluation(
         )
 
     metrics = aggregate_metrics(rows)
+    if retrieval_only:
+        metrics["refusal_accuracy"] = None
+        metrics["false_refusal_rate"] = None
     return rows, metrics
 
 
