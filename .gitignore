@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+
+# Generated artifacts
+index/
+cache/
+
+# Non-HLD/LLD local docs & tooling
+PRD.md
+PLAN.md
+AI_USAGE.md
+.agents/
+skills-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
