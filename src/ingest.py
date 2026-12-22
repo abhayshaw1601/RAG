@@ -101,9 +101,18 @@ def chunk(
                 if start + size >= len(words):
                     break
         else:
-            token_ids = tokenizer.encode(section, add_special_tokens=False)
-            for window in _split_tokens_with_overlap(token_ids, size, overlap):
-                piece = tokenizer.decode(window, skip_special_tokens=True).strip()
+            encoded = tokenizer(
+                section,
+                add_special_tokens=False,
+                return_offsets_mapping=True,
+                truncation=False,
+            )
+            offsets: list[tuple[int, int]] = encoded["offset_mapping"]
+            indices = list(range(len(offsets)))
+            for window in _split_tokens_with_overlap(indices, size, overlap):
+                start_char = offsets[window[0]][0]
+                end_char = offsets[window[-1]][1]
+                piece = section[start_char:end_char].strip()
                 if piece:
                     chunks.append(piece)
 

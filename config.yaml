@@ -4,7 +4,7 @@ top_k: 3
 retriever: dense        # dense | hybrid
 embed_model: BAAI/bge-small-en-v1.5
 llm_provider: gemini    # gemini | ollama
-llm_model: ""           # set to a model your account offers (e.g. gemini-2.5-flash or llama3.2:3b)
+llm_model: "gemini-3.1-flash-lite"           # set to a model your account offers (e.g. gemini-2.5-flash or llama3.2:3b)
 temperature: 0
 min_scores:             # used by eval/run_eval.py --check; set just below best run
   hit@3: 0.85
