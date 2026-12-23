@@ -28,7 +28,8 @@ A small, framework-free retrieval-augmented Q&A pipeline and evaluation harness 
 |   |-- retrieve.py        # Dense cosine or hybrid BM25 + RRF retrieval
 |   |-- llm.py             # Gemini / Ollama client with disk cache and retries
 |   |-- generate.py        # Grounded prompt builder and refusal detection
-|   `-- ask.py             # CLI Q&A entrypoint
+|   |-- ask.py             # CLI Q&A entrypoint
+|   `-- api.py             # Optional FastAPI server with Swagger UI at /docs
 |-- eval/
 |   |-- metrics.py         # Retrieval and faithfulness metrics
 |   |-- judge.py           # Claim-level LLM judge and agreement helper
@@ -70,6 +71,12 @@ Retrieve chunks only (no LLM call):
 ```powershell
 python -m src.retrieve "How do I configure CORS in FastAPI?" --k 3
 ```
+
+Optional HTTP API + interactive Swagger UI (`/docs`):
+```powershell
+uvicorn src.api:app --reload
+```
+Open `http://127.0.0.1:8000/docs` to test `/health`, `/retrieve`, and `/ask` directly in the browser.
 
 Run unit tests:
 ```powershell
